@@ -1,0 +1,6 @@
+{
+  "name": "Passport Photo & Exam Form Resizer",
+  "description": "Create passport size photos, 20KB/50KB SSC/UP Police/Bank exam form photos and signatures with Name & Date strip, and A4 8/12 photo print sheets offline. Free, no login, no watermark by RR Tech Labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
